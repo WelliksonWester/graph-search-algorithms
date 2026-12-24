@@ -28,7 +28,7 @@ python busca.py
 ## Grafo
 
 ```mermaid
-graph LR
+graph TD
     VG[VG · Várzea Grande] ---|10| CBA[CBA · Cuiabá]
     VG ---|60| JAN[JAN · Jangada]
     CBA ---|130| ROS[ROS · Rosário Oeste]

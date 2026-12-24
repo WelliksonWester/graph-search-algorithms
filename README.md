@@ -50,7 +50,7 @@ Para o algoritmo $A^*$, adota-se uma estimativa, também fictícia, da distânci
 | **Várzea Grande** | `VG` | 125 |
 | **Rondonópolis** | `ROND` | 265 |
 
-> **Nota:** Para os pesos deste grafo, $h(n)$ é admissível ($h(n) \le h^*(n)$) e consistente, assegurando a otimalidade global do $A^*$.
+> **Nota:** Para os pesos deste grafo, $h(n)$ é admissível (nunca superestima o custo real até o destino) e consistente, assegurando a otimalidade global do A\*.
 
 ---
 
